@@ -73,9 +73,9 @@ CUSTOM2=example2
 ## Roadmap V1 
 
 ### Phase 0 – Fondations (bloquante)
-- EventBus abstraction (Go interface)
-- GooseMQ adapter
-- ProcessDefinition repository (in-memory)
+- EventBus abstraction (Go interface) Done.
+- GooseMQ adapter Done.
+- ProcessRepository repository (in-memory) 
 
 ### Phase 1 – Exécution simple
 - Lancer un process OS
