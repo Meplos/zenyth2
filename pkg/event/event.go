@@ -13,7 +13,7 @@ type Event struct {
 	Payload   json.RawMessage
 }
 
-type EventHandler func(ctx context.Context, event Event) error
+type EventHandler func(ctx context.Context, body any) error
 
 type EventConsumer interface {
 	Subscribe(topic string, handler EventHandler)

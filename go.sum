@@ -1,2 +1,6 @@
+github.com/Meplos/goosemq v0.1.1 h1:x8zqQjBEmzMdWtl8Kz3+cVEUJ+4nZFSCdJxzIdr6nLs=
+github.com/Meplos/goosemq v0.1.1/go.mod h1:nZ8qWFseVytJW8qZu4Ts49ZOnWakqlfs/ST5E2nF0Xs=
+github.com/Meplos/goosemq v0.1.2 h1:i+FZ9xwcB07rbIUCMxRLDxH3YNMuVOsXp1BswBk9Fig=
+github.com/Meplos/goosemq v0.1.2/go.mod h1:nZ8qWFseVytJW8qZu4Ts49ZOnWakqlfs/ST5E2nF0Xs=
 github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
 github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
